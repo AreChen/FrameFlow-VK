@@ -1,0 +1,324 @@
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.374 p50=0.361 p95=0.510
+first_ms mean=2.203 p50=2.194 p95=2.318
+total_ms mean=2.203 p50=2.194 p95=2.318
+source_x=630.000 target_x=651
+output=0 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.293 p50=0.286 p95=0.434
+first_ms mean=2.096 p50=2.104 p95=2.332
+total_ms mean=2.096 p50=2.104 p95=2.332
+source_x=630.000 target_x=651
+output=0 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.262 p50=0.238 p95=0.436
+first_ms mean=2.046 p50=2.054 p95=2.320
+total_ms mean=2.046 p50=2.054 p95=2.321
+source_x=630.000 target_x=651
+output=0 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.351 p50=0.338 p95=0.458
+first_ms mean=2.185 p50=2.172 p95=2.289
+total_ms mean=2.185 p50=2.172 p95=2.289
+source_x=630.000 target_x=651
+output=0 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.432 p50=0.409 p95=0.583
+first_ms mean=3.292 p50=3.279 p95=3.591
+total_ms mean=3.293 p50=3.279 p95=3.591
+source_x=944.000 target_x=976
+output=0 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.357 p50=0.361 p95=0.494
+first_ms mean=3.192 p50=3.157 p95=3.520
+total_ms mean=3.192 p50=3.157 p95=3.521
+source_x=944.000 target_x=976
+output=0 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.357 p50=0.349 p95=0.535
+first_ms mean=3.193 p50=3.171 p95=3.464
+total_ms mean=3.193 p50=3.172 p95=3.464
+source_x=944.000 target_x=976
+output=0 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.419 p50=0.418 p95=0.565
+first_ms mean=3.250 p50=3.224 p95=3.557
+total_ms mean=3.250 p50=3.225 p95=3.557
+source_x=944.000 target_x=976
+output=0 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.449 p50=0.432 p95=0.625
+first_ms mean=4.740 p50=4.723 p95=5.033
+total_ms mean=4.740 p50=4.723 p95=5.033
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.374 p50=0.383 p95=0.542
+first_ms mean=4.546 p50=4.572 p95=4.771
+total_ms mean=4.547 p50=4.573 p95=4.771
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.390 p50=0.376 p95=0.577
+first_ms mean=4.632 p50=4.593 p95=4.919
+total_ms mean=4.632 p50=4.593 p95=4.919
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.496 p50=0.493 p95=0.656
+first_ms mean=4.821 p50=4.784 p95=5.157
+total_ms mean=4.821 p50=4.784 p95=5.157
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.723 p50=0.705 p95=0.858
+first_ms mean=2.182 p50=2.175 p95=2.336
+total_ms mean=3.068 p50=3.066 p95=3.163
+source_x=630.000 target_x=651
+output=0 fnv1a64=a8219fe302dcdda3 mask_l1_pct=3.610 spill_pct=3.122 x=638.531 expected_x=637.000 error_px=1.531
+output=1 fnv1a64=f386da49eab82800 mask_l1_pct=3.456 spill_pct=2.847 x=644.572 expected_x=644.000 error_px=0.572
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.468 p50=0.446 p95=0.713
+first_ms mean=2.039 p50=2.067 p95=2.170
+total_ms mean=2.930 p50=2.935 p95=3.067
+source_x=630.000 target_x=651
+output=0 fnv1a64=a8219fe302dcdda3 mask_l1_pct=3.610 spill_pct=3.122 x=638.531 expected_x=637.000 error_px=1.531
+output=1 fnv1a64=f386da49eab82800 mask_l1_pct=3.456 spill_pct=2.847 x=644.572 expected_x=644.000 error_px=0.572
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.469 p50=0.428 p95=0.725
+first_ms mean=1.988 p50=2.029 p95=2.180
+total_ms mean=2.874 p50=2.910 p95=3.053
+source_x=630.000 target_x=651
+output=0 fnv1a64=a8219fe302dcdda3 mask_l1_pct=3.610 spill_pct=3.122 x=638.531 expected_x=637.000 error_px=1.531
+output=1 fnv1a64=f386da49eab82800 mask_l1_pct=3.456 spill_pct=2.847 x=644.572 expected_x=644.000 error_px=0.572
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.705 p50=0.701 p95=0.866
+first_ms mean=2.139 p50=2.150 p95=2.298
+total_ms mean=3.040 p50=3.050 p95=3.202
+source_x=630.000 target_x=651
+output=0 fnv1a64=a8219fe302dcdda3 mask_l1_pct=3.610 spill_pct=3.122 x=638.531 expected_x=637.000 error_px=1.531
+output=1 fnv1a64=f386da49eab82800 mask_l1_pct=3.456 spill_pct=2.847 x=644.572 expected_x=644.000 error_px=0.572
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.736 p50=0.744 p95=0.911
+first_ms mean=3.207 p50=3.210 p95=3.353
+total_ms mean=4.732 p50=4.733 p95=4.924
+source_x=944.000 target_x=976
+output=0 fnv1a64=c2b015348890b803 mask_l1_pct=4.319 spill_pct=3.324 x=957.037 expected_x=954.667 error_px=2.370
+output=1 fnv1a64=3976c3b145b1c271 mask_l1_pct=4.101 spill_pct=3.140 x=965.525 expected_x=965.333 error_px=0.191
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.592 p50=0.602 p95=0.864
+first_ms mean=3.099 p50=3.096 p95=3.319
+total_ms mean=4.562 p50=4.563 p95=4.778
+source_x=944.000 target_x=976
+output=0 fnv1a64=c2b015348890b803 mask_l1_pct=4.319 spill_pct=3.324 x=957.037 expected_x=954.667 error_px=2.370
+output=1 fnv1a64=3976c3b145b1c271 mask_l1_pct=4.101 spill_pct=3.140 x=965.525 expected_x=965.333 error_px=0.191
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.587 p50=0.551 p95=0.835
+first_ms mean=3.110 p50=3.098 p95=3.334
+total_ms mean=4.574 p50=4.556 p95=4.779
+source_x=944.000 target_x=976
+output=0 fnv1a64=c2b015348890b803 mask_l1_pct=4.319 spill_pct=3.324 x=957.037 expected_x=954.667 error_px=2.370
+output=1 fnv1a64=3976c3b145b1c271 mask_l1_pct=4.101 spill_pct=3.140 x=965.525 expected_x=965.333 error_px=0.191
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.749 p50=0.752 p95=0.906
+first_ms mean=3.240 p50=3.239 p95=3.424
+total_ms mean=4.749 p50=4.753 p95=4.929
+source_x=944.000 target_x=976
+output=0 fnv1a64=c2b015348890b803 mask_l1_pct=4.319 spill_pct=3.324 x=957.037 expected_x=954.667 error_px=2.370
+output=1 fnv1a64=3976c3b145b1c271 mask_l1_pct=4.101 spill_pct=3.140 x=965.525 expected_x=965.333 error_px=0.191
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.863 p50=0.835 p95=1.187
+first_ms mean=4.743 p50=4.695 p95=5.084
+total_ms mean=7.137 p50=7.130 p95=7.487
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=59e8388a37492bcb mask_l1_pct=3.128 spill_pct=2.599 x=1277.332 expected_x=1274.667 error_px=2.665
+output=1 fnv1a64=74570ab26eaecb9c mask_l1_pct=3.154 spill_pct=2.503 x=1286.457 expected_x=1285.333 error_px=1.124
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.741 p50=0.725 p95=1.019
+first_ms mean=4.592 p50=4.557 p95=4.927
+total_ms mean=6.897 p50=6.863 p95=7.229
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=59e8388a37492bcb mask_l1_pct=3.128 spill_pct=2.599 x=1277.332 expected_x=1274.667 error_px=2.665
+output=1 fnv1a64=74570ab26eaecb9c mask_l1_pct=3.154 spill_pct=2.503 x=1286.457 expected_x=1285.333 error_px=1.124
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=3 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.694 p50=0.703 p95=0.999
+first_ms mean=4.518 p50=4.527 p95=4.881
+total_ms mean=6.812 p50=6.839 p95=7.176
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=59e8388a37492bcb mask_l1_pct=3.128 spill_pct=2.599 x=1277.332 expected_x=1274.667 error_px=2.665
+output=1 fnv1a64=74570ab26eaecb9c mask_l1_pct=3.154 spill_pct=2.503 x=1286.457 expected_x=1285.333 error_px=1.124
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=3 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.897 p50=0.860 p95=1.255
+first_ms mean=4.810 p50=4.741 p95=5.287
+total_ms mean=7.201 p50=7.166 p95=7.602
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=59e8388a37492bcb mask_l1_pct=3.128 spill_pct=2.599 x=1277.332 expected_x=1274.667 error_px=2.665
+output=1 fnv1a64=74570ab26eaecb9c mask_l1_pct=3.154 spill_pct=2.503 x=1286.457 expected_x=1285.333 error_px=1.124
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.971 p50=0.937 p95=1.143
+first_ms mean=2.107 p50=2.070 p95=2.185
+total_ms mean=3.989 p50=3.978 p95=4.091
+source_x=630.000 target_x=651
+output=0 fnv1a64=e05b05758f0405cf mask_l1_pct=3.010 spill_pct=2.223 x=636.765 expected_x=635.250 error_px=1.515
+output=1 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+output=2 fnv1a64=e7c81bcfdc24301a mask_l1_pct=2.731 spill_pct=1.957 x=646.083 expected_x=645.750 error_px=0.333
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.680 p50=0.622 p95=0.908
+first_ms mean=1.916 p50=1.932 p95=2.086
+total_ms mean=3.775 p50=3.799 p95=3.980
+source_x=630.000 target_x=651
+output=0 fnv1a64=e05b05758f0405cf mask_l1_pct=3.010 spill_pct=2.223 x=636.765 expected_x=635.250 error_px=1.515
+output=1 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+output=2 fnv1a64=e7c81bcfdc24301a mask_l1_pct=2.731 spill_pct=1.957 x=646.083 expected_x=645.750 error_px=0.333
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.673 p50=0.614 p95=0.988
+first_ms mean=1.908 p50=1.948 p95=2.096
+total_ms mean=3.756 p50=3.797 p95=3.950
+source_x=630.000 target_x=651
+output=0 fnv1a64=e05b05758f0405cf mask_l1_pct=3.010 spill_pct=2.223 x=636.765 expected_x=635.250 error_px=1.515
+output=1 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+output=2 fnv1a64=e7c81bcfdc24301a mask_l1_pct=2.731 spill_pct=1.957 x=646.083 expected_x=645.750 error_px=0.333
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.968 p50=0.947 p95=1.164
+first_ms mean=2.078 p50=2.058 p95=2.187
+total_ms mean=3.976 p50=3.979 p95=4.087
+source_x=630.000 target_x=651
+output=0 fnv1a64=e05b05758f0405cf mask_l1_pct=3.010 spill_pct=2.223 x=636.765 expected_x=635.250 error_px=1.515
+output=1 fnv1a64=c39afb7888559ec mask_l1_pct=3.807 spill_pct=2.842 x=641.633 expected_x=640.500 error_px=1.133
+output=2 fnv1a64=e7c81bcfdc24301a mask_l1_pct=2.731 spill_pct=1.957 x=646.083 expected_x=645.750 error_px=0.333
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=1.024 p50=1.020 p95=1.241
+first_ms mean=3.240 p50=3.237 p95=3.387
+total_ms mean=6.303 p50=6.297 p95=6.460
+source_x=944.000 target_x=976
+output=0 fnv1a64=cc51c5169a410d43 mask_l1_pct=4.180 spill_pct=3.538 x=954.870 expected_x=952.000 error_px=2.870
+output=1 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+output=2 fnv1a64=7346606d0b17b4e3 mask_l1_pct=3.389 spill_pct=2.669 x=968.327 expected_x=968.000 error_px=0.327
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.789 p50=0.769 p95=1.071
+first_ms mean=3.099 p50=3.091 p95=3.353
+total_ms mean=6.053 p50=6.055 p95=6.284
+source_x=944.000 target_x=976
+output=0 fnv1a64=cc51c5169a410d43 mask_l1_pct=4.180 spill_pct=3.538 x=954.870 expected_x=952.000 error_px=2.870
+output=1 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+output=2 fnv1a64=7346606d0b17b4e3 mask_l1_pct=3.389 spill_pct=2.669 x=968.327 expected_x=968.000 error_px=0.327
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.806 p50=0.798 p95=1.161
+first_ms mean=3.108 p50=3.089 p95=3.366
+total_ms mean=6.086 p50=6.066 p95=6.363
+source_x=944.000 target_x=976
+output=0 fnv1a64=cc51c5169a410d43 mask_l1_pct=4.180 spill_pct=3.538 x=954.870 expected_x=952.000 error_px=2.870
+output=1 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+output=2 fnv1a64=7346606d0b17b4e3 mask_l1_pct=3.389 spill_pct=2.669 x=968.327 expected_x=968.000 error_px=0.327
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=1.074 p50=1.056 p95=1.329
+first_ms mean=3.241 p50=3.235 p95=3.404
+total_ms mean=6.304 p50=6.297 p95=6.466
+source_x=944.000 target_x=976
+output=0 fnv1a64=cc51c5169a410d43 mask_l1_pct=4.180 spill_pct=3.538 x=954.870 expected_x=952.000 error_px=2.870
+output=1 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+output=2 fnv1a64=7346606d0b17b4e3 mask_l1_pct=3.389 spill_pct=2.669 x=968.327 expected_x=968.000 error_px=0.327
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=1.189 p50=1.148 p95=1.662
+first_ms mean=4.738 p50=4.699 p95=5.045
+total_ms mean=9.548 p50=9.495 p95=9.884
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=fe0b6b0a7f0e537c mask_l1_pct=2.716 spill_pct=2.489 x=1274.649 expected_x=1272.000 error_px=2.649
+output=1 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+output=2 fnv1a64=51f90050f8ab1c40 mask_l1_pct=2.879 spill_pct=2.345 x=1288.630 expected_x=1288.000 error_px=0.630
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.999 p50=1.000 p95=1.339
+first_ms mean=4.575 p50=4.567 p95=4.869
+total_ms mean=9.186 p50=9.162 p95=9.472
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=fe0b6b0a7f0e537c mask_l1_pct=2.716 spill_pct=2.489 x=1274.649 expected_x=1272.000 error_px=2.649
+output=1 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+output=2 fnv1a64=51f90050f8ab1c40 mask_l1_pct=2.879 spill_pct=2.345 x=1288.630 expected_x=1288.000 error_px=0.630
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=4 runs=120 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.990 p50=0.987 p95=1.324
+first_ms mean=4.555 p50=4.550 p95=4.866
+total_ms mean=9.171 p50=9.167 p95=9.454
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=fe0b6b0a7f0e537c mask_l1_pct=2.716 spill_pct=2.489 x=1274.649 expected_x=1272.000 error_px=2.649
+output=1 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+output=2 fnv1a64=51f90050f8ab1c40 mask_l1_pct=2.879 spill_pct=2.345 x=1288.630 expected_x=1288.000 error_px=0.630
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=4 runs=120 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=1.191 p50=1.162 p95=1.557
+first_ms mean=4.751 p50=4.719 p95=5.122
+total_ms mean=9.559 p50=9.513 p95=9.920
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=fe0b6b0a7f0e537c mask_l1_pct=2.716 spill_pct=2.489 x=1274.649 expected_x=1272.000 error_px=2.649
+output=1 fnv1a64=40f4b0d2c6c0c1d9 mask_l1_pct=3.374 spill_pct=2.983 x=1282.068 expected_x=1280.000 error_px=2.068
+output=2 fnv1a64=51f90050f8ab1c40 mask_l1_pct=2.879 spill_pct=2.345 x=1288.630 expected_x=1288.000 error_px=0.630
+ordered=1

@@ -1,0 +1,324 @@
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.115 p50=0.107 p95=0.184
+first_ms mean=0.804 p50=0.560 p95=1.804
+total_ms mean=0.804 p50=0.560 p95=1.804
+source_x=630.000 target_x=651
+output=0 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.033 p50=0.030 p95=0.061
+first_ms mean=0.580 p50=0.384 p95=1.594
+total_ms mean=0.580 p50=0.384 p95=1.594
+source_x=630.000 target_x=651
+output=0 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.034 p50=0.031 p95=0.070
+first_ms mean=0.619 p50=0.385 p95=1.609
+total_ms mean=0.619 p50=0.385 p95=1.609
+source_x=630.000 target_x=651
+output=0 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.113 p50=0.107 p95=0.183
+first_ms mean=0.688 p50=0.477 p95=1.650
+total_ms mean=0.688 p50=0.477 p95=1.651
+source_x=630.000 target_x=651
+output=0 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.119 p50=0.117 p95=0.179
+first_ms mean=0.876 p50=0.643 p95=1.767
+total_ms mean=0.877 p50=0.643 p95=1.767
+source_x=944.000 target_x=976
+output=0 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.034 p50=0.032 p95=0.063
+first_ms mean=0.759 p50=0.513 p95=1.732
+total_ms mean=0.759 p50=0.513 p95=1.732
+source_x=944.000 target_x=976
+output=0 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.046 p50=0.043 p95=0.082
+first_ms mean=0.838 p50=0.541 p95=1.992
+total_ms mean=0.838 p50=0.541 p95=1.992
+source_x=944.000 target_x=976
+output=0 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.118 p50=0.119 p95=0.159
+first_ms mean=0.899 p50=0.694 p95=1.907
+total_ms mean=0.899 p50=0.694 p95=1.907
+source_x=944.000 target_x=976
+output=0 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.138 p50=0.129 p95=0.207
+first_ms mean=1.157 p50=0.907 p95=2.127
+total_ms mean=1.157 p50=0.907 p95=2.127
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.040 p50=0.039 p95=0.075
+first_ms mean=1.085 p50=0.852 p95=2.072
+total_ms mean=1.085 p50=0.852 p95=2.073
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=2 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.040 p50=0.039 p95=0.081
+first_ms mean=1.078 p50=0.854 p95=2.199
+total_ms mean=1.078 p50=0.854 p95=2.199
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=2 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.130 p50=0.123 p95=0.190
+first_ms mean=1.181 p50=0.899 p95=2.280
+total_ms mean=1.181 p50=0.899 p95=2.280
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.202 p50=0.191 p95=0.310
+first_ms mean=0.869 p50=0.607 p95=1.822
+total_ms mean=1.117 p50=0.858 p95=2.084
+source_x=630.000 target_x=651
+output=0 fnv1a64=d49e679e24d2ce05 mask_l1_pct=3.607 spill_pct=3.129 x=638.560 expected_x=637.000 error_px=1.560
+output=1 fnv1a64=d03c3118f78343a0 mask_l1_pct=3.444 spill_pct=2.840 x=644.582 expected_x=644.000 error_px=0.582
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.057 p50=0.053 p95=0.098
+first_ms mean=0.791 p50=0.556 p95=1.824
+total_ms mean=1.030 p50=0.796 p95=2.088
+source_x=630.000 target_x=651
+output=0 fnv1a64=d49e679e24d2ce05 mask_l1_pct=3.607 spill_pct=3.129 x=638.560 expected_x=637.000 error_px=1.560
+output=1 fnv1a64=d03c3118f78343a0 mask_l1_pct=3.444 spill_pct=2.840 x=644.582 expected_x=644.000 error_px=0.582
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.049 p50=0.048 p95=0.091
+first_ms mean=0.724 p50=0.417 p95=1.710
+total_ms mean=0.961 p50=0.647 p95=1.943
+source_x=630.000 target_x=651
+output=0 fnv1a64=d49e679e24d2ce05 mask_l1_pct=3.607 spill_pct=3.129 x=638.560 expected_x=637.000 error_px=1.560
+output=1 fnv1a64=d03c3118f78343a0 mask_l1_pct=3.444 spill_pct=2.840 x=644.582 expected_x=644.000 error_px=0.582
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.200 p50=0.190 p95=0.311
+first_ms mean=0.836 p50=0.588 p95=1.794
+total_ms mean=1.086 p50=0.843 p95=2.034
+source_x=630.000 target_x=651
+output=0 fnv1a64=d49e679e24d2ce05 mask_l1_pct=3.607 spill_pct=3.129 x=638.560 expected_x=637.000 error_px=1.560
+output=1 fnv1a64=d03c3118f78343a0 mask_l1_pct=3.444 spill_pct=2.840 x=644.582 expected_x=644.000 error_px=0.582
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.201 p50=0.192 p95=0.307
+first_ms mean=1.070 p50=0.799 p95=2.046
+total_ms mean=1.392 p50=1.114 p95=2.368
+source_x=944.000 target_x=976
+output=0 fnv1a64=2f5c58cd759d61e7 mask_l1_pct=4.330 spill_pct=3.339 x=957.079 expected_x=954.667 error_px=2.413
+output=1 fnv1a64=8be38f16fac2bc10 mask_l1_pct=4.070 spill_pct=3.116 x=965.545 expected_x=965.333 error_px=0.212
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.076 p50=0.068 p95=0.126
+first_ms mean=0.997 p50=0.729 p95=2.101
+total_ms mean=1.302 p50=1.032 p95=2.401
+source_x=944.000 target_x=976
+output=0 fnv1a64=2f5c58cd759d61e7 mask_l1_pct=4.330 spill_pct=3.339 x=957.079 expected_x=954.667 error_px=2.413
+output=1 fnv1a64=8be38f16fac2bc10 mask_l1_pct=4.070 spill_pct=3.116 x=965.545 expected_x=965.333 error_px=0.212
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.052 p50=0.049 p95=0.090
+first_ms mean=0.963 p50=0.718 p95=2.007
+total_ms mean=1.272 p50=1.019 p95=2.321
+source_x=944.000 target_x=976
+output=0 fnv1a64=2f5c58cd759d61e7 mask_l1_pct=4.330 spill_pct=3.339 x=957.079 expected_x=954.667 error_px=2.413
+output=1 fnv1a64=8be38f16fac2bc10 mask_l1_pct=4.070 spill_pct=3.116 x=965.545 expected_x=965.333 error_px=0.212
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.200 p50=0.191 p95=0.301
+first_ms mean=1.034 p50=0.746 p95=2.021
+total_ms mean=1.357 p50=1.075 p95=2.349
+source_x=944.000 target_x=976
+output=0 fnv1a64=2f5c58cd759d61e7 mask_l1_pct=4.330 spill_pct=3.339 x=957.079 expected_x=954.667 error_px=2.413
+output=1 fnv1a64=8be38f16fac2bc10 mask_l1_pct=4.070 spill_pct=3.116 x=965.545 expected_x=965.333 error_px=0.212
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.197 p50=0.191 p95=0.304
+first_ms mean=1.075 p50=0.833 p95=2.050
+total_ms mean=1.918 p50=1.494 p95=3.952
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=1723f5124b1afd9c mask_l1_pct=3.129 spill_pct=2.604 x=1277.343 expected_x=1274.667 error_px=2.676
+output=1 fnv1a64=ab9ce95711e6f55e mask_l1_pct=3.150 spill_pct=2.506 x=1286.459 expected_x=1285.333 error_px=1.126
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.056 p50=0.053 p95=0.094
+first_ms mean=1.025 p50=0.759 p95=2.071
+total_ms mean=1.843 p50=1.265 p95=3.983
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=1723f5124b1afd9c mask_l1_pct=3.129 spill_pct=2.604 x=1277.343 expected_x=1274.667 error_px=2.676
+output=1 fnv1a64=ab9ce95711e6f55e mask_l1_pct=3.150 spill_pct=2.506 x=1286.459 expected_x=1285.333 error_px=1.126
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=3 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.057 p50=0.055 p95=0.100
+first_ms mean=1.009 p50=0.747 p95=2.065
+total_ms mean=1.828 p50=1.273 p95=4.015
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=1723f5124b1afd9c mask_l1_pct=3.129 spill_pct=2.604 x=1277.343 expected_x=1274.667 error_px=2.676
+output=1 fnv1a64=ab9ce95711e6f55e mask_l1_pct=3.150 spill_pct=2.506 x=1286.459 expected_x=1285.333 error_px=1.126
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=3 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.218 p50=0.199 p95=0.327
+first_ms mean=1.136 p50=0.897 p95=2.161
+total_ms mean=2.008 p50=1.495 p95=4.056
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=1723f5124b1afd9c mask_l1_pct=3.129 spill_pct=2.604 x=1277.343 expected_x=1274.667 error_px=2.676
+output=1 fnv1a64=ab9ce95711e6f55e mask_l1_pct=3.150 spill_pct=2.506 x=1286.459 expected_x=1285.333 error_px=1.126
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.266 p50=0.252 p95=0.412
+first_ms mean=0.954 p50=0.666 p95=1.889
+total_ms mean=1.466 p50=1.175 p95=2.388
+source_x=630.000 target_x=651
+output=0 fnv1a64=a41f112a650c3aa0 mask_l1_pct=3.006 spill_pct=2.218 x=636.785 expected_x=635.250 error_px=1.535
+output=1 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+output=2 fnv1a64=f4b77d19ee0bf43e mask_l1_pct=2.730 spill_pct=1.957 x=646.092 expected_x=645.750 error_px=0.342
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.063 p50=0.058 p95=0.109
+first_ms mean=0.834 p50=0.594 p95=1.794
+total_ms mean=1.318 p50=1.082 p95=2.264
+source_x=630.000 target_x=651
+output=0 fnv1a64=a41f112a650c3aa0 mask_l1_pct=3.006 spill_pct=2.218 x=636.785 expected_x=635.250 error_px=1.535
+output=1 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+output=2 fnv1a64=f4b77d19ee0bf43e mask_l1_pct=2.730 spill_pct=1.957 x=646.092 expected_x=645.750 error_px=0.342
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.061 p50=0.058 p95=0.107
+first_ms mean=0.850 p50=0.593 p95=1.878
+total_ms mean=1.333 p50=1.076 p95=2.359
+source_x=630.000 target_x=651
+output=0 fnv1a64=a41f112a650c3aa0 mask_l1_pct=3.006 spill_pct=2.218 x=636.785 expected_x=635.250 error_px=1.535
+output=1 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+output=2 fnv1a64=f4b77d19ee0bf43e mask_l1_pct=2.730 spill_pct=1.957 x=646.092 expected_x=645.750 error_px=0.342
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1280x720 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.258 p50=0.248 p95=0.402
+first_ms mean=0.923 p50=0.626 p95=1.880
+total_ms mean=1.426 p50=1.123 p95=2.383
+source_x=630.000 target_x=651
+output=0 fnv1a64=a41f112a650c3aa0 mask_l1_pct=3.006 spill_pct=2.218 x=636.785 expected_x=635.250 error_px=1.535
+output=1 fnv1a64=433ea5725ff7e02b mask_l1_pct=3.801 spill_pct=2.841 x=641.659 expected_x=640.500 error_px=1.159
+output=2 fnv1a64=f4b77d19ee0bf43e mask_l1_pct=2.730 spill_pct=1.957 x=646.092 expected_x=645.750 error_px=0.342
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.271 p50=0.258 p95=0.418
+first_ms mean=0.914 p50=0.672 p95=1.875
+total_ms mean=1.961 p50=1.514 p95=4.023
+source_x=944.000 target_x=976
+output=0 fnv1a64=385af01ecdcbfd06 mask_l1_pct=4.176 spill_pct=3.555 x=954.866 expected_x=952.000 error_px=2.866
+output=1 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+output=2 fnv1a64=e318ab81823af9bf mask_l1_pct=3.381 spill_pct=2.691 x=968.301 expected_x=968.000 error_px=0.301
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.074 p50=0.068 p95=0.120
+first_ms mean=0.837 p50=0.562 p95=1.837
+total_ms mean=1.861 p50=1.410 p95=3.854
+source_x=944.000 target_x=976
+output=0 fnv1a64=385af01ecdcbfd06 mask_l1_pct=4.176 spill_pct=3.555 x=954.866 expected_x=952.000 error_px=2.866
+output=1 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+output=2 fnv1a64=e318ab81823af9bf mask_l1_pct=3.381 spill_pct=2.691 x=968.301 expected_x=968.000 error_px=0.301
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.073 p50=0.067 p95=0.127
+first_ms mean=0.859 p50=0.569 p95=1.849
+total_ms mean=1.939 p50=1.547 p95=4.256
+source_x=944.000 target_x=976
+output=0 fnv1a64=385af01ecdcbfd06 mask_l1_pct=4.176 spill_pct=3.555 x=954.866 expected_x=952.000 error_px=2.866
+output=1 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+output=2 fnv1a64=e318ab81823af9bf mask_l1_pct=3.381 spill_pct=2.691 x=968.301 expected_x=968.000 error_px=0.301
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+1920x1080 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.275 p50=0.261 p95=0.430
+first_ms mean=0.945 p50=0.694 p95=1.873
+total_ms mean=2.064 p50=1.611 p95=4.241
+source_x=944.000 target_x=976
+output=0 fnv1a64=385af01ecdcbfd06 mask_l1_pct=4.176 spill_pct=3.555 x=954.866 expected_x=952.000 error_px=2.866
+output=1 fnv1a64=f30f189b7d5a100a mask_l1_pct=4.666 spill_pct=3.761 x=961.044 expected_x=960.000 error_px=1.044
+output=2 fnv1a64=e318ab81823af9bf mask_l1_pct=3.381 spill_pct=2.691 x=968.301 expected_x=968.000 error_px=0.301
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.269 p50=0.258 p95=0.411
+first_ms mean=1.212 p50=0.935 p95=2.257
+total_ms mean=2.643 p50=2.160 p95=4.700
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=6eb15af70019c5b0 mask_l1_pct=2.704 spill_pct=2.479 x=1274.635 expected_x=1272.000 error_px=2.635
+output=1 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+output=2 fnv1a64=53fddcc8fa73f089 mask_l1_pct=2.869 spill_pct=2.342 x=1288.638 expected_x=1288.000 error_px=0.638
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.071 p50=0.066 p95=0.120
+first_ms mean=1.102 p50=0.866 p95=2.098
+total_ms mean=2.405 p50=1.964 p95=4.458
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=6eb15af70019c5b0 mask_l1_pct=2.704 spill_pct=2.479 x=1274.635 expected_x=1272.000 error_px=2.635
+output=1 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+output=2 fnv1a64=53fddcc8fa73f089 mask_l1_pct=2.869 spill_pct=2.342 x=1288.638 expected_x=1288.000 error_px=0.638
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=4 runs=240 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.065 p50=0.062 p95=0.108
+first_ms mean=1.128 p50=0.873 p95=2.165
+total_ms mean=2.478 p50=1.971 p95=4.519
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=6eb15af70019c5b0 mask_l1_pct=2.704 spill_pct=2.479 x=1274.635 expected_x=1272.000 error_px=2.635
+output=1 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+output=2 fnv1a64=53fddcc8fa73f089 mask_l1_pct=2.869 spill_pct=2.342 x=1288.638 expected_x=1288.000 error_px=0.638
+ordered=1
+device=NVIDIA GeForce RTX 3080 Ti driver=2605432832 cpu_device=0
+2560x1440 factor=4 runs=240 direct=0 fp16=0 mode=balanced reuse=0
+submit_ms mean=0.271 p50=0.263 p95=0.380
+first_ms mean=1.242 p50=0.944 p95=2.174
+total_ms mean=2.693 p50=2.244 p95=4.607
+source_x=1264.000 target_x=1296
+output=0 fnv1a64=6eb15af70019c5b0 mask_l1_pct=2.704 spill_pct=2.479 x=1274.635 expected_x=1272.000 error_px=2.635
+output=1 fnv1a64=d54c48625df34cb mask_l1_pct=3.362 spill_pct=2.986 x=1282.088 expected_x=1280.000 error_px=2.088
+output=2 fnv1a64=53fddcc8fa73f089 mask_l1_pct=2.869 spill_pct=2.342 x=1288.638 expected_x=1288.000 error_px=0.638
+ordered=1

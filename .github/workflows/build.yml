@@ -1,0 +1,31 @@
+name: Build and test
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        guard: ['OFF', 'ON']
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libvulkan-dev glslc ninja-build
+      - run: cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release -DFRAMEFLOW_STATIC_GUARD=${{ matrix.guard }}
+      - run: cmake --build build
+      - run: ctest --test-dir build --output-on-failure
+      - run: python3 tools/compare.py docs/runs/android-marker.txt docs/runs/windows-marker.txt
+
+  android:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile for arm64
+        run: |
+          cmake -G Ninja -B build -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
+            -DANDROID_PLATFORM=android-29 -DANDROID_ABI=arm64-v8a -DANDROID_STL=c++_static \
+            -DFRAMEFLOW_STATIC_GUARD=ON \
+            -DFRAMEFLOW_GLSLC="$ANDROID_NDK_HOME/shader-tools/linux-x86_64/glslc"
+          cmake --build build

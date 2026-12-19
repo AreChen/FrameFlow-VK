@@ -1,0 +1,108 @@
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.348 p50=0.347 p95=0.493
+first_ms mean=3.168 p50=3.156 p95=3.421
+total_ms mean=3.169 p50=3.156 p95=3.421
+source_x=944.000 target_x=976
+output=0 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=0 mode=balanced reuse=1
+submit_ms mean=0.847 p50=0.853 p95=1.082
+first_ms mean=3.108 p50=3.100 p95=3.292
+total_ms mean=6.056 p50=6.050 p95=6.205
+source_x=944.000 target_x=976
+output=0 fnv1a64=cc51c5169a410d43 mask_l1_pct=4.180 spill_pct=3.538 x=954.870 expected_x=952.000 error_px=2.870
+output=1 fnv1a64=5361d24cfc68eb39 mask_l1_pct=4.495 spill_pct=3.627 x=961.151 expected_x=960.000 error_px=1.151
+output=2 fnv1a64=7346606d0b17b4e3 mask_l1_pct=3.389 spill_pct=2.669 x=968.327 expected_x=968.000 error_px=0.327
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=1 mode=balanced reuse=1
+submit_ms mean=0.348 p50=0.335 p95=0.504
+first_ms mean=3.241 p50=3.223 p95=3.646
+total_ms mean=3.241 p50=3.224 p95=3.647
+source_x=944.000 target_x=976
+output=0 fnv1a64=adc29959d747219 mask_l1_pct=4.211 spill_pct=3.446 x=961.313 expected_x=960.000 error_px=1.313
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=1 mode=balanced reuse=1
+submit_ms mean=0.801 p50=0.798 p95=1.198
+first_ms mean=3.135 p50=3.122 p95=3.499
+total_ms mean=6.137 p50=6.133 p95=6.508
+source_x=944.000 target_x=976
+output=0 fnv1a64=8d05272d12df989c mask_l1_pct=4.133 spill_pct=3.486 x=954.763 expected_x=952.000 error_px=2.763
+output=1 fnv1a64=adc29959d747219 mask_l1_pct=4.211 spill_pct=3.446 x=961.313 expected_x=960.000 error_px=1.313
+output=2 fnv1a64=6dbf7c36b161e0b0 mask_l1_pct=3.473 spill_pct=2.747 x=968.280 expected_x=968.000 error_px=0.280
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=0 mode=performance reuse=1
+submit_ms mean=0.309 p50=0.308 p95=0.486
+first_ms mean=2.618 p50=2.586 p95=2.928
+total_ms mean=2.618 p50=2.587 p95=2.928
+source_x=944.000 target_x=976
+output=0 fnv1a64=efd35ee07400488e mask_l1_pct=4.481 spill_pct=3.719 x=962.024 expected_x=960.000 error_px=2.024
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=0 mode=performance reuse=1
+submit_ms mean=0.729 p50=0.684 p95=1.039
+first_ms mean=2.558 p50=2.557 p95=2.743
+total_ms mean=4.947 p50=4.941 p95=5.125
+source_x=944.000 target_x=976
+output=0 fnv1a64=be01aadfd117aefc mask_l1_pct=3.675 spill_pct=3.121 x=954.570 expected_x=952.000 error_px=2.570
+output=1 fnv1a64=efd35ee07400488e mask_l1_pct=4.481 spill_pct=3.719 x=962.024 expected_x=960.000 error_px=2.024
+output=2 fnv1a64=ad892d144fc02c3e mask_l1_pct=3.476 spill_pct=2.689 x=968.746 expected_x=968.000 error_px=0.746
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=1 mode=performance reuse=1
+submit_ms mean=0.333 p50=0.330 p95=0.516
+first_ms mean=2.708 p50=2.683 p95=2.996
+total_ms mean=2.708 p50=2.683 p95=2.996
+source_x=944.000 target_x=976
+output=0 fnv1a64=218e5b9d6dd36b86 mask_l1_pct=4.505 spill_pct=3.733 x=962.018 expected_x=960.000 error_px=2.018
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=1 mode=performance reuse=1
+submit_ms mean=0.723 p50=0.685 p95=1.012
+first_ms mean=2.609 p50=2.617 p95=2.785
+total_ms mean=5.017 p50=5.009 p95=5.193
+source_x=944.000 target_x=976
+output=0 fnv1a64=f534930b33dc959c mask_l1_pct=3.700 spill_pct=3.137 x=954.559 expected_x=952.000 error_px=2.559
+output=1 fnv1a64=218e5b9d6dd36b86 mask_l1_pct=4.505 spill_pct=3.733 x=962.018 expected_x=960.000 error_px=2.018
+output=2 fnv1a64=a8782f1f5d00e2f7 mask_l1_pct=3.494 spill_pct=2.697 x=968.725 expected_x=968.000 error_px=0.725
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=0 mode=quality reuse=1
+submit_ms mean=0.443 p50=0.432 p95=0.587
+first_ms mean=14.208 p50=14.188 p95=14.480
+total_ms mean=14.209 p50=14.188 p95=14.480
+source_x=944.000 target_x=976
+output=0 fnv1a64=45294cf1e6c1ddee mask_l1_pct=3.677 spill_pct=3.167 x=960.679 expected_x=960.000 error_px=0.679
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=0 mode=quality reuse=1
+submit_ms mean=1.120 p50=1.125 p95=1.472
+first_ms mean=14.263 p50=14.228 p95=14.573
+total_ms mean=33.862 p50=33.847 p95=34.213
+source_x=944.000 target_x=976
+output=0 fnv1a64=5cd0d90779f90dba mask_l1_pct=3.302 spill_pct=2.932 x=954.046 expected_x=952.000 error_px=2.046
+output=1 fnv1a64=45294cf1e6c1ddee mask_l1_pct=3.677 spill_pct=3.167 x=960.679 expected_x=960.000 error_px=0.679
+output=2 fnv1a64=b01261542990568f mask_l1_pct=2.686 spill_pct=2.319 x=967.885 expected_x=968.000 error_px=-0.115
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=90 direct=1 fp16=1 mode=quality reuse=1
+submit_ms mean=0.392 p50=0.370 p95=0.578
+first_ms mean=6.452 p50=6.434 p95=6.816
+total_ms mean=6.452 p50=6.434 p95=6.817
+source_x=944.000 target_x=976
+output=0 fnv1a64=95fe701a0740fc26 mask_l1_pct=3.667 spill_pct=3.157 x=960.687 expected_x=960.000 error_px=0.687
+ordered=1
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=4 runs=90 direct=1 fp16=1 mode=quality reuse=1
+submit_ms mean=1.090 p50=1.057 p95=1.447
+first_ms mean=6.508 p50=6.485 p95=6.843
+total_ms mean=13.964 p50=13.929 p95=14.255
+source_x=944.000 target_x=976
+output=0 fnv1a64=1e3592a270eb8a2 mask_l1_pct=3.327 spill_pct=2.953 x=954.069 expected_x=952.000 error_px=2.069
+output=1 fnv1a64=95fe701a0740fc26 mask_l1_pct=3.667 spill_pct=3.157 x=960.687 expected_x=960.000 error_px=0.687
+output=2 fnv1a64=f7fd088a979ba0fa mask_l1_pct=2.690 spill_pct=2.325 x=967.878 expected_x=968.000 error_px=-0.122
+ordered=1

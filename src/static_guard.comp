@@ -1,0 +1,63 @@
+#version 450
+// Optional, conservative correction for a stationary silhouette over a pan.
+// No motion vectors or depth are assumed. Each invocation owns one texel.
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(binding = 3) uniform sampler edgeSampler;
+layout(binding = 4) uniform texture2DArray pair;
+layout(binding = 55, rgba8) uniform image2D prediction;
+
+float peak(vec3 d) { return max(d.x, max(d.y, d.z)); }
+
+vec3 source(ivec2 p, int layer) {
+    return texelFetch(sampler2DArray(pair, edgeSampler), ivec3(p, layer), 0).rgb;
+}
+
+void main() {
+    ivec2 p = ivec2(gl_GlobalInvocationID.xy);
+    ivec2 size = imageSize(prediction);
+    if (any(greaterThanEqual(p, size))) return;
+
+    vec3 a = source(p, 0);
+    vec3 b = source(p, 1);
+    float delta = peak(abs(a - b));
+    if (delta > 0.035) return;
+    vec3 target = (a + b) * 0.5;
+    vec4 result = imageLoad(prediction, p);
+    if (peak(abs(result.rgb - target)) < 0.025) return;
+
+    // Require support on three sides of the texel and a persistent contrast
+    // boundary on the fourth. Similar colors in a moving texture can match at
+    // one point by chance. Neither end frame alone establishes a static edge.
+    const ivec2 dx = ivec2(3, 0), dy = ivec2(0, 3);
+    const ivec2 taps[4] = ivec2[4](dx, -dx, dy, -dy);
+    vec4 motion;
+    vec4 contrast;
+    vec4 spread;
+    for (int i = 0; i < 4; ++i) {
+        ivec2 q = clamp(p + taps[i], ivec2(0), size - 1);
+        vec3 prev = source(q, 0);
+        vec3 next = source(q, 1);
+        motion[i] = peak(abs(prev - next));
+        contrast[i] = min(peak(abs(prev - a)), peak(abs(next - b)));
+        spread[i] = max(peak(abs(prev - a)), peak(abs(next - b)));
+    }
+    vec4 others = max(max(motion.yzwx, motion.zwxy), motion.wxyz);
+    vec4 variation = max(max(spread.yzwx, spread.zwxy), spread.wxyz);
+    vec4 support = (1.0 - smoothstep(0.008, 0.035, max(vec4(delta), others)))
+                 * (1.0 - smoothstep(0.04, 0.12, variation))
+                 * smoothstep(0.25, 0.50, contrast)
+                 * smoothstep(0.008, 0.035, motion);
+    float confidence = max(peak(support.xyz), support.w);
+    if (confidence <= 0.0) return;
+
+    // Check a wider patch on the inward side. Repeated background patterns
+    // may have the same color locally even when they move between inputs.
+    int edge = 0;
+    for (int i = 1; i < 4; ++i)
+        if (support[i] > support[edge]) edge = i;
+    ivec2 inward = clamp(p - 2 * taps[edge], ivec2(0), size - 1);
+    vec3 pa = source(inward, 0), pb = source(inward, 1);
+    confidence *= 1.0 - smoothstep(0.008, 0.035, peak(abs(pa - pb)));
+    confidence *= 1.0 - smoothstep(0.04, 0.12, peak(abs(pa - a)));
+    imageStore(prediction, p, vec4(mix(result.rgb, target, confidence), result.a));
+}

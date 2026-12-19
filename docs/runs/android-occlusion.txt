@@ -1,0 +1,84 @@
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.301 p50=0.283 p95=0.481
+first_ms mean=2.144 p50=2.121 p95=2.330
+total_ms mean=2.144 p50=2.121 p95=2.330
+step_px=12 mae_units=RGB8
+output=0 fnv1a64=b5b67a28f9a5320c travel_px=6 edge_mae=6.199 outside_mae=9.780 reveal_mae=21.636 background_mae=2.013 full_mae=1.967 edge_pixels=2920 reveal_pixels=1074
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.278 p50=0.251 p95=0.435
+first_ms mean=2.170 p50=2.160 p95=2.407
+total_ms mean=2.170 p50=2.160 p95=2.407
+step_px=12 mae_units=RGB8
+output=0 fnv1a64=b29e1e1aac563515 travel_px=6 edge_mae=2.661 outside_mae=9.780 reveal_mae=21.636 background_mae=2.013 full_mae=1.956 edge_pixels=2920 reveal_pixels=1074
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.277 p50=0.244 p95=0.437
+first_ms mean=2.167 p50=2.164 p95=2.381
+total_ms mean=2.167 p50=2.164 p95=2.381
+step_px=12 mae_units=RGB8
+output=0 fnv1a64=b29e1e1aac563515 travel_px=6 edge_mae=2.661 outside_mae=9.780 reveal_mae=21.636 background_mae=2.013 full_mae=1.956 edge_pixels=2920 reveal_pixels=1074
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1280x720 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.285 p50=0.273 p95=0.430
+first_ms mean=2.121 p50=2.115 p95=2.308
+total_ms mean=2.122 p50=2.115 p95=2.308
+step_px=12 mae_units=RGB8
+output=0 fnv1a64=b5b67a28f9a5320c travel_px=6 edge_mae=6.199 outside_mae=9.780 reveal_mae=21.636 background_mae=2.013 full_mae=1.967 edge_pixels=2920 reveal_pixels=1074
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.348 p50=0.333 p95=0.486
+first_ms mean=3.164 p50=3.161 p95=3.447
+total_ms mean=3.164 p50=3.162 p95=3.447
+step_px=24 mae_units=RGB8
+output=0 fnv1a64=f739778377fc6432 travel_px=12 edge_mae=2.637 outside_mae=13.825 reveal_mae=28.427 background_mae=7.922 full_mae=7.669 edge_pixels=4412 reveal_pixels=3228
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.364 p50=0.361 p95=0.494
+first_ms mean=3.501 p50=3.476 p95=3.758
+total_ms mean=3.501 p50=3.476 p95=3.758
+step_px=24 mae_units=RGB8
+output=0 fnv1a64=440466a468f586cb travel_px=12 edge_mae=1.365 outside_mae=13.825 reveal_mae=28.406 background_mae=7.917 full_mae=7.662 edge_pixels=4412 reveal_pixels=3228
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.369 p50=0.370 p95=0.489
+first_ms mean=3.470 p50=3.431 p95=3.766
+total_ms mean=3.470 p50=3.431 p95=3.766
+step_px=24 mae_units=RGB8
+output=0 fnv1a64=440466a468f586cb travel_px=12 edge_mae=1.365 outside_mae=13.825 reveal_mae=28.406 background_mae=7.917 full_mae=7.662 edge_pixels=4412 reveal_pixels=3228
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+1920x1080 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.366 p50=0.371 p95=0.506
+first_ms mean=3.235 p50=3.205 p95=3.502
+total_ms mean=3.235 p50=3.205 p95=3.503
+step_px=24 mae_units=RGB8
+output=0 fnv1a64=f739778377fc6432 travel_px=12 edge_mae=2.637 outside_mae=13.825 reveal_mae=28.427 background_mae=7.922 full_mae=7.669 edge_pixels=4412 reveal_pixels=3228
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.422 p50=0.427 p95=0.566
+first_ms mean=4.687 p50=4.660 p95=4.945
+total_ms mean=4.687 p50=4.661 p95=4.945
+step_px=36 mae_units=RGB8
+output=0 fnv1a64=27fe0767e4a039c2 travel_px=18 edge_mae=3.555 outside_mae=21.299 reveal_mae=15.170 background_mae=6.363 full_mae=6.161 edge_pixels=5908 reveal_pixels=6462
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.398 p50=0.402 p95=0.499
+first_ms mean=5.160 p50=5.156 p95=5.462
+total_ms mean=5.160 p50=5.157 p95=5.462
+step_px=36 mae_units=RGB8
+output=0 fnv1a64=c987d23073a5100 travel_px=18 edge_mae=1.922 outside_mae=21.299 reveal_mae=15.170 background_mae=6.373 full_mae=6.168 edge_pixels=5908 reveal_pixels=6462
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=1 scene=occlusion
+submit_ms mean=0.411 p50=0.418 p95=0.546
+first_ms mean=5.195 p50=5.171 p95=5.456
+total_ms mean=5.195 p50=5.171 p95=5.456
+step_px=36 mae_units=RGB8
+output=0 fnv1a64=c987d23073a5100 travel_px=18 edge_mae=1.922 outside_mae=21.299 reveal_mae=15.170 background_mae=6.373 full_mae=6.168 edge_pixels=5908 reveal_pixels=6462
+device=Adreno (TM) 840 driver=2150932533 cpu_device=0
+2560x1440 factor=2 runs=120 direct=1 fp16=0 mode=balanced reuse=1 guard=0 scene=occlusion
+submit_ms mean=0.404 p50=0.399 p95=0.558
+first_ms mean=4.655 p50=4.647 p95=4.956
+total_ms mean=4.656 p50=4.647 p95=4.956
+step_px=36 mae_units=RGB8
+output=0 fnv1a64=27fe0767e4a039c2 travel_px=18 edge_mae=3.555 outside_mae=21.299 reveal_mae=15.170 background_mae=6.363 full_mae=6.161 edge_pixels=5908 reveal_pixels=6462
